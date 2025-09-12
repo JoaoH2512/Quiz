@@ -48,3 +48,11 @@
     font-size: 18px;
     
 }
+.container .correct{
+    background: #fff;
+    border-color: #00d397;
+}
+.container .wrong{
+    background: #fff;
+    border-color: red;
+}
